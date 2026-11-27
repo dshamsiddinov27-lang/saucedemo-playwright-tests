@@ -1,0 +1,18 @@
+{
+  "name": "saucedemo-playwright-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "Dilshod Shamsiddinov",
+  "license": "MIT",
+  "description": "UI test automation for saucedemo.com with Playwright + TypeScript (Page Object Model)",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^20.19.43",
+    "typescript": "^7.0.2"
+  }
+}
